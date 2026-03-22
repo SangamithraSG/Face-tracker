@@ -1,0 +1,41 @@
+{
+  "video_source": "record_20250620_183903.mp4",
+  "rtsp_url": "rtsp://your_camera_ip:554/stream",
+  "use_rtsp": false,
+
+  "detection": {
+    "model": "yolov8n-face.pt",
+    "confidence_threshold": 0.5,
+    "detection_skip_frames": 3,
+    "iou_threshold": 0.45
+  },
+
+  "recognition": {
+    "model_name": "buffalo_l",
+    "similarity_threshold": 0.6,
+    "embedding_size": 512
+},
+
+"tracking": {
+    "max_disappeared_frames": 60,
+    "max_tracking_distance": 150
+},
+
+  "logging": {
+    "log_dir": "logs",
+    "entries_dir": "logs/entries",
+    "exits_dir": "logs/exits",
+    "events_log": "logs/events.log",
+    "image_quality": 95
+  },
+
+  "database": {
+    "path": "db/visitors.db"
+  },
+
+  "display": {
+    "show_video": true,
+    "draw_landmarks": false,
+    "window_name": "Face Tracker"
+  }
+}

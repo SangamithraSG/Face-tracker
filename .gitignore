@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.db
+logs/
+*.mp4
+*.avi
+*.mov
+~/.insightface/
+.DS_Store
